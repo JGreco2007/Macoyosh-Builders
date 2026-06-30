@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macoyosh Builders — Luxury Home Building in Southern Arizona</title>
+    <meta name="description" content="Macoyosh Builders crafts fully bespoke private residences throughout southern Arizona. Over 25 years of quiet expertise in custom home construction.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="Macoyosh Builders Logo.png" alt="Macoyosh Builders">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#methods">Building Methods</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="nav-cta">Begin a Conversation</a></li>
+                <li><a href="tel:5208701223" class="nav-phone">(520) 870-1223</a></li>
+                <li class="nav-social">
+                    <a href="https://www.instagram.com/macoyosh.builders/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/p/Macoyosh-Builders-100079926203284/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.025 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.026 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.971h-1.513c-1.49 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796v8.437C19.612 23.093 24 18.098 24 12.073z"/></svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero — scroll-driven canvas image sequence -->
+    <section class="hero" id="home">
+        <div class="hero-sticky">
+            <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+            <!-- Fallback for no-JS / failed preload -->
+            <noscript>
+                <video class="hero-fallback-video" autoplay muted loop playsinline>
+                    <source src="Macoyosh Builders Hero Transformation.mp4" type="video/mp4">
+                </video>
+            </noscript>
+
+            <!-- Loading state shown during frame preload -->
+            <div class="hero-loader" id="heroLoader">
+                <img src="frames/frame_001.jpg" alt="" class="hero-loader-bg">
+                <div class="hero-loader-ui">
+                    <div class="hero-loader-track"><div class="hero-loader-fill" id="heroLoaderFill"></div></div>
+                    <span class="hero-loader-pct" id="heroLoaderPct">0%</span>
+                </div>
+            </div>
+
+            <div class="hero-overlay" id="heroOverlay"></div>
+            <div class="hero-content" id="heroContent">
+                <p class="hero-pre">Macoyosh Builders</p>
+                <h1>Luxury Home Building<br>in Southern Arizona</h1>
+                <p class="hero-sub">For those who refuse to live in someone else's vision.</p>
+                <a href="#contact" class="btn btn--primary">Begin the Conversation</a>
+            </div>
+            <!-- Scroll milestone text blocks -->
+            <div class="hero-milestone hero-milestone--bl" data-enter="0.38" data-leave="0.55" data-bg="0.35">
+                <h3>Your land. Your vision.</h3>
+                <p>We begin where you do&mdash;with the terrain beneath your feet and the life you intend to build on it. Every orientation, every sight line, considered before a single wall goes up.</p>
+            </div>
+            <div class="hero-milestone hero-milestone--tl" data-enter="0.58" data-leave="0.75" data-bg="0.42">
+                <h3>Twenty-five years of quiet expertise.</h3>
+                <p>Our subcontractors have been with us for over two decades. That kind of trust is not advertised. It is built, year after year, home after home.</p>
+            </div>
+            <div class="hero-milestone hero-milestone--br" data-enter="0.78" data-leave="0.95" data-bg="0.50">
+                <h3>This is what custom means.</h3>
+                <p>Not a floor plan from a catalog. Not another builder's compromise. A home that belongs to no one else&mdash;entirely, unmistakably yours.</p>
+            </div>
+
+            <div class="scroll-cue" id="scrollCue">
+                <span>Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+            <div class="hero-progress"><div class="hero-progress-bar" id="heroProgress"></div></div>
+        </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-split">
+                <div class="intro-images">
+                    <div class="intro-image reveal reveal-left">
+                        <img src="Front%20Door%20Brick%20Image.png" alt="Front door with stone detail">
+                    </div>
+                    <div class="intro-image reveal reveal-left">
+                        <img src="Kitchen%20Image2.png" alt="Luxury kitchen interior with warm lighting">
+                    </div>
+                </div>
+                <div class="intro-inner">
+                    <div class="intro-rule reveal reveal-line"></div>
+                    <blockquote class="intro-quote reveal">
+                        Every detail, every material, every window placement belongs to you.
+                        We are simply the craftspeople honored enough to build it.
+                    </blockquote>
+                    <div class="intro-stats" data-stagger>
+                        <div class="stat reveal">
+                            <span class="stat-num">25+</span>
+                            <span class="stat-label">Years of Expertise</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat reveal">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Bespoke Design</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat reveal">
+                            <span class="stat-num">Tucson, AZ</span>
+                            <span class="stat-label">Southern Arizona</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-head" data-stagger>
+                <span class="section-tag reveal">In Their Words</span>
+                <h2 class="reveal">From Those Who've Built With Us</h2>
+            </div>
+            <div class="testimonials-grid" data-stagger>
+                <article class="testi-card reveal reveal-scale">
+                    <div class="testi-mark">&ldquo;</div>
+                    <p class="testi-body">
+                        From the very beginning, the Macoyosh team offered creative improvements to our initial floor plan
+                        that we hadn't considered. Throughout construction, we were kept closely informed and built a
+                        relationship founded on mutual respect and trust. When challenges arose&mdash;as they do in any
+                        build&mdash;they were resolved with care and quality. The pricing was transparent and reasonable
+                        from start to finish.
+                    </p>
+                    <footer class="testi-footer">
+                        <span class="testi-name">L. &amp; A. Smith</span>
+                        <span class="testi-loc">Tucson, Arizona</span>
+                    </footer>
+                </article>
+                <article class="testi-card reveal reveal-scale">
+                    <div class="testi-mark">&ldquo;</div>
+                    <p class="testi-body">
+                        The staff was pleasant, budget-conscious, and genuinely helpful&mdash;from finding our lot to
+                        customizing every detail of our Southwest design. Their experienced contractors documented
+                        each phase with video, and any post-construction adjustments were handled promptly.
+                        We would build with Macoyosh again without hesitation.
+                    </p>
+                    <footer class="testi-footer">
+                        <span class="testi-name">B. &amp; C. Yeager</span>
+                        <span class="testi-loc">Coyote Creek, Tucson</span>
+                    </footer>
+                </article>
+                <article class="testi-card reveal reveal-scale">
+                    <div class="testi-mark">&ldquo;</div>
+                    <p class="testi-body">
+                        There is a certain peace of mind that comes from knowing your forever home
+                        is being built by people who care as much about it as you do.
+                        That is what Macoyosh gave us.
+                    </p>
+                    <footer class="testi-footer">
+                        <span class="testi-name">M. &amp; H. Hines</span>
+                        <span class="testi-loc">Tucson, Arizona</span>
+                    </footer>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atmospheric break -->
+    <!-- About the Owner -->
+    <section class="about-owner">
+        <div class="container">
+            <div class="about-owner-grid">
+                <div class="about-owner-text reveal reveal-left">
+                    <span class="section-tag">Meet the Builder</span>
+                    <h2>Led by Someone Who Builds Alongside You</h2>
+                    <p>Michelle Palafox has spent over 25 years in Tucson's design and building community&mdash;not behind a desk, but on the ground, walking job sites, selecting materials, and studying architecture from Tucson to Japan to the Ch&acirc;teau de Versailles. She has led a team that includes a designer trained at the University of Arizona College of Architecture, one of the top twenty programs in the country. She knows how a plan translates into a house and makes smart decisions that improve buildability. Every Macoyosh home reflects that hands-on expertise: a builder who knows your name, understands your vision, and is personally invested in getting every detail right.</p>
+                    <a href="#contact" class="btn btn--dark">Start a Conversation</a>
+                </div>
+                <div class="about-owner-img reveal reveal-right">
+                    <img src="Macoyosh%20Owner%20Shot.png" alt="Michelle Palafox, CEO of Macoyosh Builders">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-break" style="background-image:url('Kitchen%20Warm%20Lighting%20Photo.png')"></div>
+
+    <!-- Photo Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-head" data-stagger>
+                <span class="section-tag reveal">Our Work</span>
+                <h2 class="reveal">A Portfolio of Intention</h2>
+                <p class="section-desc reveal">Each residence is a collaboration between client vision and Sonoran landscape.<br>No two are alike&mdash;and that is the point.</p>
+            </div>
+            <div class="gallery-grid" data-stagger>
+                <div class="gallery-cell gallery-cell--hero reveal reveal-scale" data-caption="Saguaro Ranch Residence &mdash; Exterior at Sunset">
+                    <img src="Macoyosh%20Builders%20Hero%20Image.png" alt="Saguaro Ranch residence exterior at desert sunset" loading="lazy">
+                    <div class="gallery-label"><span>Saguaro Ranch Residence</span></div>
+                </div>
+                <div class="gallery-cell reveal reveal-scale" data-caption="Interior Living Space">
+                    <img src="Interior%20Living.jpg" alt="Interior Living" loading="lazy">
+                </div>
+                <div class="gallery-cell reveal reveal-scale" data-caption="Kitchen Detail">
+                    <img src="Kitchen%20Detail.png" alt="Kitchen Detail" loading="lazy">
+                </div>
+                <div class="gallery-cell reveal reveal-scale" data-caption="Primary Suite">
+                    <img src="Primary%20Suite.jpg" alt="Primary Suite" loading="lazy">
+                </div>
+                <div class="gallery-cell reveal reveal-scale" data-caption="Exterior Stone Detail">
+                    <img src="Exterior%20Detail.jpg" alt="Exterior Detail" loading="lazy">
+                </div>
+                <div class="gallery-cell gallery-cell--wide reveal" data-caption="Desert Courtyard">
+                    <img src="Desert%20Courtyard.png" alt="Desert Courtyard" loading="lazy">
+                </div>
+                <div class="gallery-cell reveal reveal-scale" data-caption="Twilight Elevation">
+                    <img src="Twilight%20Shot.png" alt="Twilight View" loading="lazy">
+                </div>
+                <div class="gallery-cell reveal reveal-scale" data-caption="Bathroom Detail">
+                    <img src="Bathroom%20Shot.png" alt="Bath Detail" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-hidden="true">
+        <button class="lb-close" aria-label="Close gallery">&times;</button>
+        <button class="lb-prev" aria-label="Previous">&lsaquo;</button>
+        <button class="lb-next" aria-label="Next">&rsaquo;</button>
+        <div class="lb-body">
+            <img src="" alt="" id="lbImg">
+            <p class="lb-caption" id="lbCaption"></p>
+        </div>
+    </div>
+
+    <!-- Building Methods -->
+    <section class="methods" id="methods">
+        <div class="container">
+            <div class="section-head section-head--light" data-stagger>
+                <span class="section-tag reveal">The Craft</span>
+                <h2 class="reveal">How We Build</h2>
+                <p class="section-desc reveal">Every Macoyosh home includes materials chosen for permanence and beauty,<br>constructed by subcontractors we have trusted for over two decades.</p>
+            </div>
+
+            <div class="methods-expand-wrap">
+                <button class="methods-expand-all" id="methodsExpandAll" aria-pressed="false">+ Expand All</button>
+            </div>
+
+            <div class="methods-columns" data-stagger>
+                <div class="method-col reveal">
+                    <h3>Construction Standards</h3>
+                    <div class="method-accordion">
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Structure</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">We offer several structural options including 2x6 framing, masonry, Rastra, adobe, and more</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Insulation</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Advanced systems engineered for desert climate efficiency&mdash;interior insulation in bedrooms, baths, and laundry for sound control in every home</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Moisture Control</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Tyvek wrap for comprehensive moisture and air management</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Structural Integrity</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Wire mesh integration for long-term crack prevention or post tension</div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="method-col reveal">
+                    <h3>Interior Finishes</h3>
+                    <div class="method-accordion">
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Countertops</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Several types of countertops including marble, quartz, quartzite, and granite from our curated showroom collection</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Cabinetry</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Custom built with soft-closing dovetail drawers throughout</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Tile &amp; Stone</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Wide selection including porcelain, natural stone, and wood planks with custom showers and tub surrounds</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Appliances</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Wide selection of high-end appliances including Viking and Wolf if desired</div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="method-col reveal">
+                    <h3>Technology &amp; Infrastructure</h3>
+                    <div class="method-accordion">
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Smart Home</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Full preparation as baseline&mdash;not a premium add-on</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Solar Ready</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Complete solar panel infrastructure prep in every home</div></div>
+                        </div>
+                        <div class="method-item">
+                            <button class="method-q" aria-expanded="false"><span>Sink Options</span><span class="method-icon"></span></button>
+                            <div class="method-a"><div class="method-a-inner">Drop-in or undermount configurations to suit your design&mdash;we also offer one-of-a-kind sinks in hand-hammered copper, glass, stone, and petrified wood</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="methods-aside reveal">These are our standard inclusions. Every home is built to your specific vision&mdash;your wish list is where we begin, not where we compromise.</p>
+
+            <div class="services" data-stagger>
+                <div class="service reveal reveal-scale">
+                    <span class="service-num">01</span>
+                    <h4>Custom Home Construction</h4>
+                    <p>Fully bespoke residences crafted around your individual style, your land, and the way you intend to live.</p>
+                </div>
+                <div class="service reveal reveal-scale">
+                    <span class="service-num">02</span>
+                    <h4>Land Exploration &amp; Planning</h4>
+                    <p>Terrain assessment, orientation study, and site planning to ensure your home belongs to its landscape.</p>
+                </div>
+                <div class="service reveal reveal-scale">
+                    <span class="service-num">03</span>
+                    <h4>Design Collaboration</h4>
+                    <p>Working alongside your designers&mdash;or ours&mdash;from existing blueprints or entirely from scratch.</p>
+                </div>
+                <div class="service reveal reveal-scale">
+                    <span class="service-num">04</span>
+                    <h4>Showroom Experience</h4>
+                    <p>Hundreds of material samples in our private showroom&mdash;marble, hand-hammered copper, forged iron, and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-head" data-stagger>
+                <span class="section-tag reveal">Before We Begin</span>
+                <h2 class="reveal">Common Questions</h2>
+            </div>
+            <div class="faq-list" data-stagger>
+                <div class="faq-item reveal">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>How do I start the process?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p>Begin with your blueprints&mdash;or the idea of them. Contact us for a complimentary consultation where we discuss your terrain, views, home orientation, and design vision. Our goal from the first conversation is to understand how you want to live, and to begin shaping an energy-efficient custom home around that understanding. Don&rsquo;t have land yet? We can help with that too.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>How does the design process work?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p>It starts with a consultation&mdash;your ideas, your specifications. From there, we develop multiple drafts for your review through our sister company, Macoyosh Drafting, Our in-house team then addresses every detail: flooring, plumbing, cabinetry, lighting. We can also connect you with trusted interior designers. The focus is always on creating visual impact that respects your investment.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>How long does a custom home take to build?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p>Most homes take between 12 and 18 months, depending on size, design complexity, and site conditions. High-end luxury homes can take up to two years, as every detail is taken care of. We consistently deliver ahead of industry timelines while maintaining the standard of craft our clients expect.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>How does the home building process start?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">
+                            <p>We can help you find land and verify that it&rsquo;s buildable. From there, we design your blueprints and submit them for permitting. If needed, we&rsquo;ll work directly with your bank to keep financing on track. Once everything is approved, we break ground and build your home&mdash;working with you every step of the way to make sure the final result is exactly what you envisioned.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Macoyosh Family -->
+    <section class="family">
+        <div class="container">
+            <div class="section-head" data-stagger>
+                <span class="section-tag reveal">The Macoyosh Family</span>
+                <h2 class="reveal">Three Brands. One Standard.</h2>
+            </div>
+            <div class="family-grid" data-stagger>
+                <div class="family-item reveal reveal-scale">
+                    <a href="#home" class="family-card">
+                        <img class="family-card-img" src="Macoyosh%20Builders%20Hero%20Image.png" alt="Macoyosh Builders — finished luxury home at sunset">
+                        <div class="family-card-overlay">
+                            <h3>Macoyosh Builders</h3>
+                            <p>Luxury Custom Home Construction</p>
+                        </div>
+                    </a>
+                    <span class="family-label">MacoyoshBuilders.com</span>
+                </div>
+                <div class="family-item reveal reveal-scale">
+                    <a href="https://macoyoshdrafting.com" target="_blank" rel="noopener" class="family-card">
+                        <img class="family-card-img" src="Drafting%20Card%20Image%20Holder.png" alt="Macoyosh Drafting — architectural blueprints on walnut desk">
+                        <div class="family-card-overlay">
+                            <h3>Macoyosh Drafting</h3>
+                            <p>Custom Blueprints &amp; Drafting Services</p>
+                        </div>
+                    </a>
+                    <span class="family-label">MacoyoshDrafting.com</span>
+                </div>
+                <div class="family-item reveal reveal-scale">
+                    <a href="https://corshellerealty.com" target="_blank" rel="noopener" class="family-card">
+                        <img class="family-card-img" src="Corshelle%20Reality%20Card%20Image%20Holder.png" alt="Corshelle Realty — Sonoran desert land at sunset">
+                        <div class="family-card-overlay">
+                            <h3>Corshelle Realty</h3>
+                            <p>Land Acquisition &amp; Property Sales</p>
+                        </div>
+                    </a>
+                    <span class="family-label">CorshelleRealty.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal reveal-left">
+                    <span class="section-tag">Let's Begin</span>
+                    <h2>Start the Conversation</h2>
+                    <p class="contact-lead">Building a home is personal. So is the way we begin. Reach out when you are ready&mdash;there is no pressure, no timeline but yours.</p>
+                    <address class="contact-details">
+                        <div class="contact-block">
+                            <span class="contact-label">Visit Our Showroom</span>
+                            <span class="contact-val">8727 E Golf Links Road<br>Tucson, AZ 85730</span>
+                        </div>
+                        <div class="contact-block">
+                            <span class="contact-label">Call</span>
+                            <a href="tel:5208701223" class="contact-val">(520) 870-1223</a>
+                        </div>
+                        <div class="contact-block">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:michelle.builder@gmail.com" class="contact-val">michelle.builder@gmail.com</a>
+                        </div>
+                    </address>
+                </div>
+                <div class="contact-form-wrap reveal reveal-right">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fname">Name</label>
+                                <input type="text" id="fname" name="name" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="femail">Email</label>
+                                <input type="email" id="femail" name="email" required autocomplete="email">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="fphone">Phone</label>
+                            <input type="tel" id="fphone" name="phone" autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="fmessage">Tell us about your vision</label>
+                            <textarea id="fmessage" name="message" rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid" data-stagger>
+                <div class="footer-brand reveal">
+                    <a href="#home"><img src="Macoyosh Builders Logo.png" alt="Macoyosh Builders" class="footer-logo"></a>
+                    <p>Where passion meets craftsmanship.<br>Building homes that stand the test of time, one vision at a time.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/macoyosh.builders/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/p/Macoyosh-Builders-100079926203284/" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.025 4.388 11.02 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.026 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.971h-1.513c-1.49 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796v8.437C19.612 23.093 24 18.098 24 12.073z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col reveal">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#methods">Building Methods</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col reveal">
+                    <h4>The Macoyosh Family</h4>
+                    <ul>
+                        <li><a href="https://macoyoshbuilders.com" target="_blank" rel="noopener">Macoyosh Builders</a></li>
+                        <li><a href="https://macoyoshdrafting.com" target="_blank" rel="noopener">Macoyosh Drafting</a></li>
+                        <li><a href="https://corshellerealty.com" target="_blank" rel="noopener">Corshelle Realty</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Macoyosh Builders. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
