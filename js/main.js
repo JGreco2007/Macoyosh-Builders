@@ -439,7 +439,7 @@
         if (e.key === 'ArrowRight') lbNav(1);
     });
 
-    /* --- Contact form (basic front-end handling) -------- */
+    /* --- Contact form (FormSubmit) ----------------------- */
     var form = document.getElementById('contactForm');
 
     form.addEventListener('submit', function (e) {
@@ -455,16 +455,45 @@
 
         var btn = form.querySelector('.btn--submit');
         var original = btn.textContent;
-        btn.textContent = 'Thank you — we will be in touch.';
+        btn.textContent = 'Sending…';
         btn.disabled = true;
         btn.style.opacity = '.6';
 
-        setTimeout(function () {
-            btn.textContent = original;
-            btn.disabled = false;
-            btn.style.opacity = '';
-            form.reset();
-        }, 4000);
+        var payload = {
+            name: name,
+            email: email,
+            phone: form.querySelector('[name="phone"]').value.trim(),
+            message: form.querySelector('[name="message"]').value.trim(),
+            _subject: form.querySelector('[name="_subject"]').value,
+            _template: form.querySelector('[name="_template"]').value
+        };
+
+        fetch('https://formsubmit.co/ajax/michelle.builder@gmail.com', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        })
+            .then(function (response) {
+                if (!response.ok) throw new Error('Submission failed');
+                btn.textContent = 'Thank you — we will be in touch.';
+                setTimeout(function () {
+                    btn.textContent = original;
+                    btn.disabled = false;
+                    btn.style.opacity = '';
+                    form.reset();
+                }, 4000);
+            })
+            .catch(function () {
+                btn.textContent = 'Something went wrong — please try again.';
+                setTimeout(function () {
+                    btn.textContent = original;
+                    btn.disabled = false;
+                    btn.style.opacity = '';
+                }, 4000);
+            });
     });
 
 })();
